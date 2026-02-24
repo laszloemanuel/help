@@ -1,0 +1,23 @@
+{
+  "name": "hungarian-calendar-task-tracker",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "build": "node scripts/build.mjs",
+    "start": "node scripts/start.mjs",
+    "lint": "node scripts/lint.mjs",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "dependencies": {
+    "next": "14.2.5",
+    "react": "18.2.0",
+    "react-dom": "18.2.0",
+    "next-auth": "^4.24.7",
+    "zod": "^3.23.8",
+    "@supabase/supabase-js": "^2.45.1",
+    "openai": "^4.63.0",
+    "@fullcalendar/react": "^6.1.15"
+  }
+}
